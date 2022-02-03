@@ -1,6 +1,6 @@
 # Installation
 
-## git clone
+## Git clone
 
 The fastest way to start using this module is to clone it from git into AOSService\PackagesLocalDirectory
 
