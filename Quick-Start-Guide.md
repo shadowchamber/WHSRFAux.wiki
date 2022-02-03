@@ -61,7 +61,7 @@ We should inherit new class from WhsWorkExecuteDisplayAux and set attribute to u
 
 ### Service Class
 
-	public class NewFeatureService
+	public class NewMenuItemService
 	{
 		public void process(NewFeatureModel _model, WHSRFDataServiceProcessArgsAux _args)
 		{
