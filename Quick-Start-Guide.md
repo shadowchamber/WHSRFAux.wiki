@@ -1,6 +1,6 @@
 The fastest way to start using this module is to clone it from git into AOSService\PackagesLocalDirectory
 
-On cloud hosted environments AOSService is usually on disk k:
+On cloud hosted environments AOSService is usually on disk k: so open command line and run commands:
 
 `k:`
 
@@ -8,7 +8,7 @@ On cloud hosted environments AOSService is usually on disk k:
 
 `git clone https://github.com/shadowchamber/WHSRFAux.git`
 
-On self hosted VHD environments AOSService is usually on disk c:
+On self hosted VHD environments AOSService is usually on disk c: so open command line and run commands:
 
 `c:`
 
@@ -16,3 +16,4 @@ On self hosted VHD environments AOSService is usually on disk c:
 
 `git clone https://github.com/shadowchamber/WHSRFAux.git`
 
+Then open visual studio and build module WHSRFAux
