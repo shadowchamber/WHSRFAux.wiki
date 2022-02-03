@@ -61,4 +61,21 @@ We should inherit new class from WhsWorkExecuteDisplayAux and set attribute to u
 
 ### Service Class
 
+	public class NewFeatureService
+	{
+		public void process(NewFeatureModel _model, WHSRFDataServiceProcessArgsAux _args)
+		{
+			if (_model.parmWHSLicensePlateId() == '')
+			{
+				// if license plate is empty then reset the whole process.
+				_args.parmReset(true);
 
+				return;
+			}
+			
+			// show info on success page
+			info(_model.parmWHSLicensePlateId());
+
+			// TODO: do required work
+		}
+	}
