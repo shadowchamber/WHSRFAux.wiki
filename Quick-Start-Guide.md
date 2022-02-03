@@ -42,6 +42,24 @@ We should inherit new class from WhsWorkExecuteDisplayAux and set attribute to u
 
     }
 
+Additionally we can add info method to show additional step information:
+
+	public void infoWHSLicensePlateId(NewFeatureModel _model)
+	{
+		info(_model.parmWHSLicensePlateId());
+	}
+	
+and we can add 'visible' method to specify condition when this field should be shown to user.
+	
+	public boolean visibleWHSLicensePlateId(NewFeatureModel _model)
+    {
+        WHSRFMenuItemTable menuItem;
+
+        select firstonly NewFeatureMenuItemOption from menuItem
+            where menuItem.MenuItemName == pass.lookupStr(#MenuItem);
+
+        return menuItem.NewFeatureMenuItemOption;
+    }
 
 ### Data Contract
 
@@ -58,6 +76,19 @@ We should inherit new class from WhsWorkExecuteDisplayAux and set attribute to u
 			return whsLicensePlate;
 		}
 	}
+
+Additionally we can add validation method:
+
+	public boolean validateWHSLicensePlateId()
+	{
+		boolean res = true;
+		
+		return res;
+	}
+	
+if it fails the process stops on current step.
+
+
 
 ### Service Class
 
