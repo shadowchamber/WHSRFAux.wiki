@@ -45,5 +45,20 @@ We should inherit new class from WhsWorkExecuteDisplayAux and set attribute to u
 
 ### Data Contract
 
+	[DataContract, WHSRFModelAux("@NewModel:NewFeatureTitle")]
+	public class NewFeatureModel
+	{
+		private WHSLicensePlateId whsLicensePlate;
+
+		[DataMember, WHSRFModelFieldAux(1)]
+		public WHSLicensePlateId parmWHSLicensePlateId(WHSLicensePlateId _whsLicensePlate = whsLicensePlate)
+		{
+			whsLicensePlate = _whsLicensePlate;
+		
+			return whsLicensePlate;
+		}
+	}
+
 ### Service Class
+
 
