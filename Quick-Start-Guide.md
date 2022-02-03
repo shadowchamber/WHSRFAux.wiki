@@ -25,3 +25,27 @@ Then open visual studio and build module WHSRFAux
 ## Deployable package
 
 Alternatively you can install latest deployable package from [releases](https://github.com/shadowchamber/WHSRFAux/releases)
+
+# New menu item functionality creation
+
+## Menu item
+
+As usual we create new menu item from web interface, nothing special is required.
+
+## Create required classes
+
+### Based on WhsWorkExecuteDisplayAux
+
+We should inherit new class from WhsWorkExecuteDisplayAux and set attribute to use service method "process" (name it as you like) in service class "WHSRFDataServiceAux" (name it as you like).
+
+[WHSWorkExecuteMode(WHSWorkExecuteMode::NewMenuItem)]
+[WHSRFDataServiceAux(classStr(NewMenuItemService), methodStr(NewMenuItemService, process))]
+public class WHSWorkExecuteDisplayNewMenuItem extends WhsWorkExecuteDisplayAux
+{
+
+}
+
+### Data Contract
+
+### Service Class
+
