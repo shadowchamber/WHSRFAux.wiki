@@ -17,3 +17,6 @@ On self hosted VHD environments AOSService is usually on disk c: so open command
 `git clone https://github.com/shadowchamber/WHSRFAux.git`
 
 Then open visual studio and build module WHSRFAux
+
+
+Alternatively you can install latest deployable package from [releases](https://github.com/shadowchamber/WHSRFAux/releases)
